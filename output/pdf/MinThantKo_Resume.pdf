@@ -1,0 +1,71 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 3406 >>
+stream
+BT /F2 29 Tf 0.13 0.17 0.23 rg 1 0 0 1 48 742 Tm (Min Thant Ko) Tj ET
+BT /F2 15 Tf 0.08 0.38 0.43 rg 1 0 0 1 48 716 Tm (Full Stack Laravel Developer) Tj ET
+BT /F1 10 Tf 0.32 0.38 0.45 rg 1 0 0 1 48 694 Tm (Yangon, Myanmar  |  +95 9401841741  |  mr.minthantko@gmail.com) Tj ET
+BT /F1 10 Tf 0.32 0.38 0.45 rg 1 0 0 1 48 679 Tm (github.com/MinThantKo365  |  minthantko.site) Tj ET
+BT /F2 11 Tf 0.08 0.38 0.43 rg 1 0 0 1 48 645 Tm (PROFILE) Tj ET
+0.08 0.38 0.43 RG 0.7 w 48 638 m 564 638 l S
+BT /F1 10.5 Tf 0.32 0.38 0.45 rg 1 0 0 1 48 620 Tm (Full Stack Laravel Developer focused on backend development, database management) Tj ET
+BT /F1 10.5 Tf 0.32 0.38 0.45 rg 1 0 0 1 48 605 Tm (and REST APIs. Experienced with PHP, Laravel, MySQL and Vue.js in business) Tj ET
+BT /F1 10.5 Tf 0.32 0.38 0.45 rg 1 0 0 1 48 590 Tm (applications. Currently expanding skills in AWS Cloud Computing and Linux.) Tj ET
+BT /F2 11 Tf 0.08 0.38 0.43 rg 1 0 0 1 48 555 Tm (EXPERIENCE) Tj ET
+0.08 0.38 0.43 RG 0.7 w 48 548 m 564 548 l S
+BT /F2 13 Tf 0.13 0.17 0.23 rg 1 0 0 1 48 531 Tm (Full Stack Developer) Tj ET
+BT /F1 10.5 Tf 0.08 0.38 0.43 rg 1 0 0 1 48 514 Tm (Global Technology Company  |  Jul 2025 - Present  |  Yangon) Tj ET
+BT /F1 10.5 Tf 0.32 0.38 0.45 rg 1 0 0 1 48 493 Tm (Developed an Employee Management System and a Job Vacancies Portal with) Tj ET
+BT /F1 10.5 Tf 0.32 0.38 0.45 rg 1 0 0 1 48 478 Tm (an admin dashboard and vacancy management.) Tj ET
+BT /F1 10.5 Tf 0.32 0.38 0.45 rg 1 0 0 1 48 463 Tm (Contributed to KPI projects through database design, project architecture) Tj ET
+BT /F1 10.5 Tf 0.32 0.38 0.45 rg 1 0 0 1 48 448 Tm (and development of core system features.) Tj ET
+BT /F2 13 Tf 0.13 0.17 0.23 rg 1 0 0 1 48 416 Tm (AI Developer Intern) Tj ET
+BT /F1 10.5 Tf 0.08 0.38 0.43 rg 1 0 0 1 48 399 Tm (My Day Thu Kywal  |  Apr 2025 - Jul 2025) Tj ET
+BT /F1 10.5 Tf 0.32 0.38 0.45 rg 1 0 0 1 48 378 Tm (Contributed to image classification model training, data preprocessing,) Tj ET
+BT /F1 10.5 Tf 0.32 0.38 0.45 rg 1 0 0 1 48 363 Tm (dataset filtering, API development and model integration using Python,) Tj ET
+BT /F1 10.5 Tf 0.32 0.38 0.45 rg 1 0 0 1 48 348 Tm (PyTorch and TensorFlow.) Tj ET
+BT /F2 11 Tf 0.08 0.38 0.43 rg 1 0 0 1 48 315 Tm (TECHNICAL SKILLS) Tj ET
+0.08 0.38 0.43 RG 0.7 w 48 308 m 564 308 l S
+BT /F1 10.5 Tf 0.32 0.38 0.45 rg 1 0 0 1 48 290 Tm (Backend: PHP, Laravel, REST APIs, MySQL, database design) Tj ET
+BT /F1 10.5 Tf 0.32 0.38 0.45 rg 1 0 0 1 48 275 Tm (Frontend: Vue.js, JavaScript, HTML, CSS, Bootstrap) Tj ET
+BT /F1 10.5 Tf 0.32 0.38 0.45 rg 1 0 0 1 48 260 Tm (Tools: Git, GitHub, Postman, Axure RP) Tj ET
+BT /F1 10.5 Tf 0.32 0.38 0.45 rg 1 0 0 1 48 245 Tm (Learning: AWS Cloud Computing, Linux | C# and Cisco Packet Tracer: basic) Tj ET
+BT /F2 11 Tf 0.08 0.38 0.43 rg 1 0 0 1 48 207 Tm (EDUCATION) Tj ET
+0.08 0.38 0.43 RG 0.7 w 48 200 m 564 200 l S
+BT /F2 11 Tf 0.13 0.17 0.23 rg 1 0 0 1 48 182 Tm (B.Sc. \(Hons\) Computing - University of Greenwich) Tj ET
+BT /F1 10 Tf 0.32 0.38 0.45 rg 1 0 0 1 48 166 Tm (2024 - 2025) Tj ET
+BT /F2 11 Tf 0.13 0.17 0.23 rg 1 0 0 1 48 143 Tm (NCC Level 5 Diploma in Computing - M.S.T College) Tj ET
+BT /F1 10 Tf 0.32 0.38 0.45 rg 1 0 0 1 48 127 Tm (2023 - 2024) Tj ET
+BT /F2 11 Tf 0.13 0.17 0.23 rg 1 0 0 1 48 104 Tm (NCC Level 4 Diploma in Computing - Twinkle College) Tj ET
+BT /F1 10 Tf 0.32 0.38 0.45 rg 1 0 0 1 48 88 Tm (2022 - 2023) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3854
+%%EOF

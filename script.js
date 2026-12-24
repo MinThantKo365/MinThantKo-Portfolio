@@ -22,7 +22,7 @@
   const formSubmitError = document.getElementById('form-submit-error');
   const typingText = document.getElementById('typing-text');
 
-  const TITLES = ['Full Stack Developer', 'Database Architect', 'Cloud Enthusiast'];
+  const TITLES = ['Full Stack Developer', 'Backend Development', 'Database Management', 'AWS Cloud Infrastructure'];
   let titleIndex = 0, charIndex = 0, isDeleting = false;
 
   const INITIAL_PROJECT_COUNT = 6;
@@ -97,6 +97,7 @@
     }
 
     if (!isDeleting && charIndex === current.length) {
+      if (TITLES.length === 1) return;
       speed = 2000;
       isDeleting = true;
     } else if (isDeleting && charIndex === 0) {
